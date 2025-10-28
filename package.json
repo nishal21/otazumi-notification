@@ -1,0 +1,21 @@
+{
+  "name": "otazumi-notifications-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Otazumi anime notifications",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step required'",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  },
+  "keywords": ["anime", "notifications", "firebase", "vercel"],
+  "author": "nishal21",
+  "license": "MIT"
+}
